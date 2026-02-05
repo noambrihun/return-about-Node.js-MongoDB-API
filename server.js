@@ -39,7 +39,7 @@ app.get('/tasks', async (req, res) => {
 
 // create a post route for the tasks path
 app.post('/tasks',async (req, res) => {
-    const newTask = newTask({
+    const newTask = new Task({
       title: req.body.title,
       description: req.body.description,
       status: req.body.status || "todo",
